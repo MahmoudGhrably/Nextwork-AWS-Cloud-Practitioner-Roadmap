@@ -1,0 +1,22 @@
+# NextWork AWS Cloud Practitioner Roadmap
+
+Hands-on labs from my journey through the AWS Cloud Practitioner Roadmap on [nextwork.ai](https://nextwork.ai).
+
+## Why this repo exists
+I want to help people who are starting out in cloud computing. This repo will cover all 42 labs of the roadmap, added one by one as I complete and polish them. Each lab shows the steps I took, with screenshots, explained in simple and professional English.
+
+## Labs
+**Progress: 1 of 42 published**
+
+| # | Lab | What you'll do | Time |
+|---|---|---|---|
+| 01 | [Set Up an AWS Account](labs/01-set-up-an-aws-account/set-up-an-aws-account.pdf) | Create and verify an account, set up billing, and turn on Free Tier alerts | About 10 minutes |
+
+## How to use these labs
+Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
+
+## A note on costs
+Some AWS services cost money. Check your plan and billing alerts before you start a lab.
+
+## Disclaimer
+This is a personal learning project. It is not an official NextWork or AWS repository.
