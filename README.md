@@ -6,7 +6,7 @@ Hands-on labs from my journey through the AWS Cloud Practitioner Roadmap on [nex
 I want to help people who are starting out in cloud computing. This repo will cover all 42 labs of the roadmap, added one by one as I complete and polish them. Each lab shows the steps I took, with screenshots, explained in simple and professional English.
 
 ## Labs
-**Progress: 4 of 42 published**
+**Progress: 5 of 42 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -14,6 +14,7 @@ I want to help people who are starting out in cloud computing. This repo will co
 | 02 | [Host a Website on Amazon S3](labs/02-host-a-website-on-amazon-s3/host-a-website-on-amazon-s3.pdf) | Create a bucket, upload a site, turn on static hosting, fix a 403 error and add a bucket policy | About 30 minutes |
 | 03 | [Cloud Security with AWS IAM](labs/03-cloud-security-with-aws-iam/cloud-security-with-aws-iam.pdf) | Control access to EC2 instances using tags, IAM policies, user groups and the Policy Simulator | About 30 minutes |
 | 04 | [Build a Virtual Private Cloud](labs/04-build-a-virtual-private-cloud/build-a-virtual-private-cloud.pdf) | Create a VPC, a subnet and an internet gateway, then try the AWS CLI in CloudShell | About 1 hour |
+| 05 | [VPC Traffic Flow and Security](labs/05-vpc-traffic-flow-and-security/vpc-traffic-flow-and-security.pdf) | Set up a route table, security group and network ACL, then track your resources with EC2 Global View | About 1 hour |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
