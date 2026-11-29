@@ -6,7 +6,7 @@ Hands-on labs from my journey through the AWS Cloud Practitioner Roadmap on [nex
 I want to help people who are starting out in cloud computing. This repo will cover all 42 labs of the roadmap, added one by one as I complete and polish them. Each lab shows the steps I took, with screenshots, explained in simple and professional English.
 
 ## Labs
-**Progress: 9 of 42 published**
+**Progress: 10 of 42 published**
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
@@ -19,6 +19,7 @@ I want to help people who are starting out in cloud computing. This repo will co
 | 07 | [Launching VPC Resources](labs/07-launching-vpc-resources/launching-vpc-resources.pdf) | Launch public and private EC2 instances, then set up a VPC quickly using the VPC resource map | About 1 hour |
 | 08 | [Testing VPC Connectivity](labs/08-testing-vpc-connectivity/testing-vpc-connectivity.pdf) | Connect to your servers, fix blocked traffic, and test connectivity with ping and curl | About 1 hour |
 | 09 | [VPC Peering](labs/09-vpc-peering/vpc-peering.pdf) | Connect two VPCs with a peering connection, update route tables, and test it with ping | About 1 hour |
+| 10 | [VPC Monitoring with Flow Logs](labs/10-vpc-monitoring-with-flow-logs/vpc-monitoring-with-flow-logs.pdf) | Record network traffic with VPC Flow Logs and analyze it with CloudWatch Logs Insights | About 1 hour |
 
 ## How to use these labs
 Follow them in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
