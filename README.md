@@ -6,14 +6,14 @@ Hands-on labs from my journey through the [AWS Cloud Practitioner Roadmap](https
 This is my personal practice space for building my cloud skills. I'm working through the roadmap's 24 labs in 5 parts: AWS setup, networks, databases, security and a three-tier web app. For each lab, I record the steps I took, with screenshots, in simple and professional English.
 
 ## Roadmap
-**Progress: 17 of 24 published**
+**Progress: 18 of 24 published**
 
 | Part | Topic | Published |
 |---|---|---|
 | 1 | [Get Started with AWS](#part-1-get-started-with-aws) | 3 of 3 |
 | 2 | [AWS Networks](#part-2-aws-networks) | 9 of 9 |
 | 3 | [AWS Databases](#part-3-aws-databases) | 4 of 4 |
-| 4 | [AWS Security](#part-4-aws-security) | 0 of 4 |
+| 4 | [AWS Security](#part-4-aws-security) | 1 of 4 |
 | 5 | [AWS Three-Tier Web App](#part-5-aws-three-tier-web-app) | 1 of 4 |
 
 ## Part 1: Get Started with AWS
@@ -51,7 +51,7 @@ This is my personal practice space for building my cloud skills. I'm working thr
 
 | # | Lab | What you'll do | Time |
 |---|---|---|---|
-| 1 | Encrypt Data with AWS KMS | Coming soon | |
+| 1 | [Encrypt Data with AWS KMS](labs/part-4-aws-security/01-encrypt-data-with-aws-kms/encrypt-data-with-aws-kms.pdf) | Encrypt a DynamoDB table with your own KMS key and test who can read the data | 1 hour |
 | 2 | Threat Detection with GuardDuty | Coming soon | |
 | 3 | Secure Secrets with Secrets Manager | Coming soon | |
 | 4 | Build a Security Monitoring System | Coming soon | |
