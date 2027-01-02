@@ -6,7 +6,7 @@ Hands-on labs from my journey through the [AWS Cloud Practitioner Roadmap](https
 This is my personal practice space for building my cloud skills. I'm working through the roadmap's 24 labs in 5 parts: AWS setup, networks, databases, security and a three-tier web app. For each lab, I record the steps I took, with screenshots, in simple and professional English.
 
 ## Roadmap
-**Progress: 23 of 24 published**
+**Progress: 24 of 24 published**
 
 | Part | Topic | Published |
 |---|---|---|
@@ -14,7 +14,7 @@ This is my personal practice space for building my cloud skills. I'm working thr
 | 2 | [AWS Networks](#part-2-aws-networks) | 9 of 9 |
 | 3 | [AWS Databases](#part-3-aws-databases) | 4 of 4 |
 | 4 | [AWS Security](#part-4-aws-security) | 4 of 4 |
-| 5 | [AWS Three-Tier Web App](#part-5-aws-three-tier-web-app) | 3 of 4 |
+| 5 | [AWS Three-Tier Web App](#part-5-aws-three-tier-web-app) | 4 of 4 |
 
 ## Part 1: Get Started with AWS
 
@@ -63,7 +63,7 @@ This is my personal practice space for building my cloud skills. I'm working thr
 | 1 | [Website Delivery with CloudFront](labs/part-5-aws-three-tier-web-app/01-website-delivery-with-cloudfront/website-delivery-with-cloudfront.pdf) | Serve a website from a private S3 bucket through CloudFront and compare load times | 1 hour |
 | 2 | [APIs with Lambda + API Gateway](labs/part-5-aws-three-tier-web-app/02-apis-with-lambda-api-gateway/apis-with-lambda-api-gateway.pdf) | Build a REST API with a Lambda function, deploy it to a stage and document it | 1 hour |
 | 3 | [Fetch Data with AWS Lambda](labs/part-5-aws-three-tier-web-app/03-fetch-data-with-aws-lambda/fetch-data-with-aws-lambda.pdf) | Read a DynamoDB item with a Lambda function and limit its permissions with an inline policy | |
-| 4 | Build a Three-Tier Web App | Coming soon | |
+| 4 | [Build a Three-Tier Web App](labs/part-5-aws-three-tier-web-app/04-build-a-three-tier-web-app/build-a-three-tier-web-app.pdf) | Connect CloudFront, S3, API Gateway, Lambda and DynamoDB into one web app and fix a CORS error | 2 hours |
 
 ## How to use these labs
 Follow the parts in order. AWS screens and Free Tier rules change over time, so what you see may differ from the screenshots.
