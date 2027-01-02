@@ -62,7 +62,7 @@ This is my personal practice space for building my cloud skills. I completed all
 |---|---|---|---|
 | 1 | [Website Delivery with CloudFront](labs/part-5-aws-three-tier-web-app/01-website-delivery-with-cloudfront/website-delivery-with-cloudfront.pdf) | Serve a website from a private S3 bucket through CloudFront and compare load times | 1 hour |
 | 2 | [APIs with Lambda + API Gateway](labs/part-5-aws-three-tier-web-app/02-apis-with-lambda-api-gateway/apis-with-lambda-api-gateway.pdf) | Build a REST API with a Lambda function, deploy it to a stage and document it | 1 hour |
-| 3 | [Fetch Data with AWS Lambda](labs/part-5-aws-three-tier-web-app/03-fetch-data-with-aws-lambda/fetch-data-with-aws-lambda.pdf) | Read a DynamoDB item with a Lambda function and limit its permissions with an inline policy | |
+| 3 | [Fetch Data with AWS Lambda](labs/part-5-aws-three-tier-web-app/03-fetch-data-with-aws-lambda/fetch-data-with-aws-lambda.pdf) | Read a DynamoDB item with a Lambda function and limit its permissions with an inline policy | 1 hour |
 | 4 | [Build a Three-Tier Web App](labs/part-5-aws-three-tier-web-app/04-build-a-three-tier-web-app/build-a-three-tier-web-app.pdf) | Connect CloudFront, S3, API Gateway, Lambda and DynamoDB into one web app and fix a CORS error | 2 hours |
 
 ## How to use these labs
