@@ -3,7 +3,7 @@
 Hands-on labs from my journey through the [AWS Cloud Practitioner Roadmap](https://nextwork.ai/explore/roadmaps/aws-cloud-practitioner-roadmap) on NextWork.
 
 ## About this repo
-This is my personal practice space for building my cloud skills. I'm working through the roadmap's 24 labs in 5 parts: AWS setup, networks, databases, security and a three-tier web app. For each lab, I record the steps I took, with screenshots, in simple and professional English.
+This is my personal practice space for building my cloud skills. I completed all 24 labs of the roadmap, in 5 parts: AWS setup, networks, databases, security and a three-tier web app. For each lab, I record the steps I took, with screenshots, in simple and professional English.
 
 ## Roadmap
 **Progress: 24 of 24 published**
